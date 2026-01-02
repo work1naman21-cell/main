@@ -1,0 +1,1408 @@
+2025-11-20 16:23:49,035 - __main__ - INFO - ============================================================
+2025-11-20 16:23:49,035 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:23:49,035 - __main__ - INFO - ⏰ Time: 2025-11-20 16:23:49.035822
+2025-11-20 16:23:49,035 - __main__ - INFO - ============================================================
+2025-11-20 16:23:49,065 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:23:59,356 - app.services.email_service - ERROR - ❌ [EMAIL] SMTP error sending to john.recipient@yopmail.com: Connection unexpectedly closed
+2025-11-20 16:23:59,356 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:23:59,362 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:24:09,577 - app.services.email_service - ERROR - ❌ [EMAIL] SMTP error sending to john.blockchain@yopmail.com: Connection unexpectedly closed
+2025-11-20 16:24:09,577 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:24:09,582 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:24:19,798 - app.services.email_service - ERROR - ❌ [EMAIL] SMTP error sending to jane.frontend@yopmail.com: Connection unexpectedly closed
+2025-11-20 16:24:19,798 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:24:19,803 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:24:29,972 - app.services.email_service - ERROR - ❌ [EMAIL] SMTP error sending to jane.backend@yopmail.com: Connection unexpectedly closed
+2025-11-20 16:24:29,973 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:24:29,973 - __main__ - INFO - ============================================================
+2025-11-20 16:24:29,973 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:24:29,973 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:24:29,974 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:24:29,974 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:24:29,974 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:24:29,974 - __main__ - INFO - ============================================================
+2025-11-20 16:24:29,975 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:28:18,474 - __main__ - INFO - ============================================================
+2025-11-20 16:28:18,474 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:28:18,474 - __main__ - INFO - ⏰ Time: 2025-11-20 16:28:18.474157
+2025-11-20 16:28:18,474 - __main__ - INFO - ============================================================
+2025-11-20 16:28:18,502 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:28:18,507 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:28:18,518 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:28:18,520 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:28:18,521 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:28:18,522 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:28:18,523 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:28:18,525 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:28:18,525 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:28:18,526 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:28:18,528 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:28:18,528 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:28:18,528 - __main__ - INFO - ============================================================
+2025-11-20 16:28:18,528 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:28:18,528 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:28:18,528 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:28:18,528 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:28:18,528 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:28:18,529 - __main__ - INFO - ============================================================
+2025-11-20 16:28:18,529 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:35:26,456 - __main__ - INFO - ============================================================
+2025-11-20 16:35:26,464 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:35:26,464 - __main__ - INFO - ⏰ Time: 2025-11-20 16:35:26.464509
+2025-11-20 16:35:26,464 - __main__ - INFO - ============================================================
+2025-11-20 16:35:26,492 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:26,492 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: name 'loggger' is not defined
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    loggger.info(f"SMPT_HOST", settings.SMPT_HOST)
+    ^^^^^^^
+NameError: name 'loggger' is not defined. Did you mean: 'logger'?
+2025-11-20 16:35:26,493 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:35:26,494 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:26,494 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: name 'loggger' is not defined
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    loggger.info(f"SMPT_HOST", settings.SMPT_HOST)
+    ^^^^^^^
+NameError: name 'loggger' is not defined. Did you mean: 'logger'?
+2025-11-20 16:35:26,495 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:35:26,497 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:26,497 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: name 'loggger' is not defined
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    loggger.info(f"SMPT_HOST", settings.SMPT_HOST)
+    ^^^^^^^
+NameError: name 'loggger' is not defined. Did you mean: 'logger'?
+2025-11-20 16:35:26,497 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:35:26,498 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:26,498 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: name 'loggger' is not defined
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    loggger.info(f"SMPT_HOST", settings.SMPT_HOST)
+    ^^^^^^^
+NameError: name 'loggger' is not defined. Did you mean: 'logger'?
+2025-11-20 16:35:26,499 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:35:26,499 - __main__ - INFO - ============================================================
+2025-11-20 16:35:26,499 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:35:26,499 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:35:26,499 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:35:26,499 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:35:26,499 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:35:26,499 - __main__ - INFO - ============================================================
+2025-11-20 16:35:26,499 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:35:56,321 - __main__ - INFO - ============================================================
+2025-11-20 16:35:56,321 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:35:56,321 - __main__ - INFO - ⏰ Time: 2025-11-20 16:35:56.321663
+2025-11-20 16:35:56,321 - __main__ - INFO - ============================================================
+2025-11-20 16:35:56,349 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:56,350 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: 'Settings' object has no attribute 'SMPT_HOST'
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    logger.info(f"SMPT_HOST", settings.SMPT_HOST)
+                              ^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/job_bank/venv/lib/python3.12/site-packages/pydantic/main.py", line 761, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'Settings' object has no attribute 'SMPT_HOST'. Did you mean: 'SMTP_HOST'?
+2025-11-20 16:35:56,351 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:35:56,353 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:56,353 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: 'Settings' object has no attribute 'SMPT_HOST'
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    logger.info(f"SMPT_HOST", settings.SMPT_HOST)
+                              ^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/job_bank/venv/lib/python3.12/site-packages/pydantic/main.py", line 761, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'Settings' object has no attribute 'SMPT_HOST'. Did you mean: 'SMTP_HOST'?
+2025-11-20 16:35:56,353 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:35:56,354 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:56,354 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: 'Settings' object has no attribute 'SMPT_HOST'
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    logger.info(f"SMPT_HOST", settings.SMPT_HOST)
+                              ^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/job_bank/venv/lib/python3.12/site-packages/pydantic/main.py", line 761, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'Settings' object has no attribute 'SMPT_HOST'. Did you mean: 'SMTP_HOST'?
+2025-11-20 16:35:56,355 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:35:56,356 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:35:56,356 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: 'Settings' object has no attribute 'SMPT_HOST'
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 210, in send_job_notification_email
+    logger.info(f"SMPT_HOST", settings.SMPT_HOST)
+                              ^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/job_bank/venv/lib/python3.12/site-packages/pydantic/main.py", line 761, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'Settings' object has no attribute 'SMPT_HOST'. Did you mean: 'SMTP_HOST'?
+2025-11-20 16:35:56,357 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:35:56,357 - __main__ - INFO - ============================================================
+2025-11-20 16:35:56,357 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:35:56,357 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:35:56,357 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:35:56,357 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:35:56,357 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:35:56,357 - __main__ - INFO - ============================================================
+2025-11-20 16:35:56,357 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:36:24,865 - __main__ - INFO - ============================================================
+2025-11-20 16:36:24,866 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:36:24,866 - __main__ - INFO - ⏰ Time: 2025-11-20 16:36:24.866071
+2025-11-20 16:36:24,866 - __main__ - INFO - ============================================================
+2025-11-20 16:36:24,894 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:36:26,008 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 16:36:26,704 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to john.recipient@yopmail.com...
+2025-11-20 16:36:28,309 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to john.recipient@yopmail.com
+2025-11-20 16:36:28,310 - app.services.email_service - INFO -    Jobs included: Senior AI/ML Engineer, Blockchain Developer, Machine Learning Researcher, Python Backend Developer, AI/ML Data Scientist, Blockchain Solutions Architect
+2025-11-20 16:36:28,591 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to john.recipient@yopmail.com, marked 6 notifications
+2025-11-20 16:36:28,597 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:36:29,544 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 16:36:30,219 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to john.blockchain@yopmail.com...
+2025-11-20 16:36:31,771 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to john.blockchain@yopmail.com
+2025-11-20 16:36:31,771 - app.services.email_service - INFO -    Jobs included: Senior AI/ML Engineer, Blockchain Developer, Machine Learning Researcher, Python Backend Developer, AI/ML Data Scientist, Blockchain Solutions Architect
+2025-11-20 16:36:32,037 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to john.blockchain@yopmail.com, marked 6 notifications
+2025-11-20 16:36:32,049 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:36:32,998 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 16:36:33,635 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to jane.frontend@yopmail.com...
+2025-11-20 16:36:35,179 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to jane.frontend@yopmail.com
+2025-11-20 16:36:35,179 - app.services.email_service - INFO -    Jobs included: Frontend UI Developer, Full Stack JavaScript Developer, React UI/UX Developer, Python Backend Developer, Node.js Backend Engineer, React Native Mobile Developer, Full Stack React Developer
+2025-11-20 16:36:35,443 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to jane.frontend@yopmail.com, marked 7 notifications
+2025-11-20 16:36:35,458 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:36:36,652 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 16:36:37,291 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to jane.backend@yopmail.com...
+2025-11-20 16:36:38,842 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to jane.backend@yopmail.com
+2025-11-20 16:36:38,842 - app.services.email_service - INFO -    Jobs included: Frontend UI Developer, Full Stack JavaScript Developer, React UI/UX Developer, Python Backend Developer, Node.js Backend Engineer, React Native Mobile Developer, Full Stack React Developer
+2025-11-20 16:36:39,105 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to jane.backend@yopmail.com, marked 7 notifications
+2025-11-20 16:36:39,105 - __main__ - INFO - ============================================================
+2025-11-20 16:36:39,105 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:36:39,105 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:36:39,105 - __main__ - INFO -    ✅ Emails Sent: 4
+2025-11-20 16:36:39,106 - __main__ - INFO -    ❌ Emails Failed: 0
+2025-11-20 16:36:39,106 - __main__ - INFO -    📝 Notifications Marked: 26
+2025-11-20 16:36:39,106 - __main__ - INFO - ============================================================
+2025-11-20 16:36:39,106 - __main__ - INFO - ✅ Email notification job completed successfully
+2025-11-20 16:49:05,313 - __main__ - INFO - ============================================================
+2025-11-20 16:49:05,313 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:49:05,313 - __main__ - INFO - ⏰ Time: 2025-11-20 16:49:05.313734
+2025-11-20 16:49:05,313 - __main__ - INFO - ============================================================
+2025-11-20 16:49:05,342 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:05,357 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:05,367 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:49:05,368 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:05,371 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:05,371 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:49:05,373 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:05,375 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:05,375 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:49:05,377 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:05,379 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:05,380 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:49:05,380 - __main__ - INFO - ============================================================
+2025-11-20 16:49:05,380 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:49:05,380 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:49:05,380 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:49:05,380 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:49:05,380 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:49:05,380 - __main__ - INFO - ============================================================
+2025-11-20 16:49:05,380 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:49:13,650 - __main__ - INFO - ============================================================
+2025-11-20 16:49:13,650 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:49:13,650 - __main__ - INFO - ⏰ Time: 2025-11-20 16:49:13.650894
+2025-11-20 16:49:13,650 - __main__ - INFO - ============================================================
+2025-11-20 16:49:13,679 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:13,683 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:13,684 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:49:13,685 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:13,687 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:13,688 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:49:13,689 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:13,691 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:13,692 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:49:13,693 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:13,696 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:13,696 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:49:13,696 - __main__ - INFO - ============================================================
+2025-11-20 16:49:13,696 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:49:13,696 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:49:13,696 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:49:13,696 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:49:13,696 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:49:13,696 - __main__ - INFO - ============================================================
+2025-11-20 16:49:13,696 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:49:49,843 - __main__ - INFO - ============================================================
+2025-11-20 16:49:49,843 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:49:49,843 - __main__ - INFO - ⏰ Time: 2025-11-20 16:49:49.843266
+2025-11-20 16:49:49,843 - __main__ - INFO - ============================================================
+2025-11-20 16:49:49,872 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:49,877 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:49,878 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:49:49,879 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:49,881 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:49,882 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:49:49,884 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:49,889 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:49,889 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:49:49,891 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:49:49,893 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:49:49,893 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:49:49,893 - __main__ - INFO - ============================================================
+2025-11-20 16:49:49,893 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:49:49,893 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:49:49,893 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:49:49,893 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:49:49,893 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:49:49,893 - __main__ - INFO - ============================================================
+2025-11-20 16:49:49,893 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:50:06,822 - __main__ - INFO - ============================================================
+2025-11-20 16:50:06,822 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:50:06,822 - __main__ - INFO - ⏰ Time: 2025-11-20 16:50:06.822229
+2025-11-20 16:50:06,822 - __main__ - INFO - ============================================================
+2025-11-20 16:50:06,848 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:50:06,854 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:50:06,856 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:50:06,858 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:50:06,860 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:50:06,861 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:50:06,863 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:50:06,865 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:50:06,865 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:50:06,868 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:50:06,870 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:50:06,870 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:50:06,870 - __main__ - INFO - ============================================================
+2025-11-20 16:50:06,870 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:50:06,870 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:50:06,870 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:50:06,870 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:50:06,870 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:50:06,870 - __main__ - INFO - ============================================================
+2025-11-20 16:50:06,870 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:51:01,454 - __main__ - INFO - ============================================================
+2025-11-20 16:51:01,454 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:51:01,454 - __main__ - INFO - ⏰ Time: 2025-11-20 16:51:01.454770
+2025-11-20 16:51:01,454 - __main__ - INFO - ============================================================
+2025-11-20 16:51:01,483 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:01,489 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:01,490 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:51:01,491 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:01,493 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:01,494 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:51:01,495 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:01,497 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:01,497 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:51:01,499 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:01,501 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:01,501 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:51:01,501 - __main__ - INFO - ============================================================
+2025-11-20 16:51:01,501 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:51:01,501 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:51:01,501 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:51:01,501 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:51:01,501 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:51:01,501 - __main__ - INFO - ============================================================
+2025-11-20 16:51:01,501 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:51:58,760 - __main__ - INFO - ============================================================
+2025-11-20 16:51:58,760 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:51:58,760 - __main__ - INFO - ⏰ Time: 2025-11-20 16:51:58.760920
+2025-11-20 16:51:58,760 - __main__ - INFO - ============================================================
+2025-11-20 16:51:58,790 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:58,794 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:58,796 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:51:58,798 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:58,800 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:58,800 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:51:58,802 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:58,804 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:58,804 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:51:58,805 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:51:58,807 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:51:58,808 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:51:58,808 - __main__ - INFO - ============================================================
+2025-11-20 16:51:58,808 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:51:58,808 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:51:58,808 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:51:58,808 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:51:58,808 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:51:58,808 - __main__ - INFO - ============================================================
+2025-11-20 16:51:58,808 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:52:24,656 - __main__ - INFO - ============================================================
+2025-11-20 16:52:24,656 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:52:24,656 - __main__ - INFO - ⏰ Time: 2025-11-20 16:52:24.656515
+2025-11-20 16:52:24,656 - __main__ - INFO - ============================================================
+2025-11-20 16:52:24,685 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:24,689 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:24,690 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:52:24,691 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:24,693 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:24,693 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:52:24,695 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:24,697 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:24,698 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:52:24,699 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:24,701 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:24,701 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:52:24,702 - __main__ - INFO - ============================================================
+2025-11-20 16:52:24,702 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:52:24,702 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:52:24,702 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:52:24,702 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:52:24,702 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:52:24,702 - __main__ - INFO - ============================================================
+2025-11-20 16:52:24,702 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:52:45,490 - __main__ - INFO - ============================================================
+2025-11-20 16:52:45,490 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:52:45,490 - __main__ - INFO - ⏰ Time: 2025-11-20 16:52:45.490741
+2025-11-20 16:52:45,490 - __main__ - INFO - ============================================================
+2025-11-20 16:52:45,518 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:45,523 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.recipient@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:45,524 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:52:45,526 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:45,528 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to john.blockchain@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:45,528 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:52:45,530 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:45,532 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.frontend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:45,533 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:52:45,535 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:52:45,536 - app.services.email_service - ERROR - ❌ [EMAIL] Error sending notification to jane.backend@yopmail.com: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/var/www/html/job_bank/app/services/email_service.py", line 211, in send_job_notification_email
+    with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 101] Network is unreachable
+2025-11-20 16:52:45,537 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:52:45,537 - __main__ - INFO - ============================================================
+2025-11-20 16:52:45,537 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:52:45,537 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:52:45,537 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:52:45,537 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:52:45,537 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:52:45,537 - __main__ - INFO - ============================================================
+2025-11-20 16:52:45,537 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:57:17,693 - __main__ - INFO - ============================================================
+2025-11-20 16:57:17,693 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:57:17,693 - __main__ - INFO - ⏰ Time: 2025-11-20 16:57:17.693572
+2025-11-20 16:57:17,693 - __main__ - INFO - ============================================================
+2025-11-20 16:57:17,721 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:17,721 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,724 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:17,725 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,725 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:17,725 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:17,725 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:17,725 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:17,725 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:57:17,726 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:17,726 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:17,728 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:57:17,729 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:17,729 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,730 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:17,730 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,730 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:17,730 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:17,730 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:17,730 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:17,731 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:57:17,732 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:17,732 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:17,734 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:57:17,734 - __main__ - INFO - ============================================================
+2025-11-20 16:57:17,734 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:57:17,734 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:57:17,734 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:57:17,734 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:57:17,734 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:57:17,734 - __main__ - INFO - ============================================================
+2025-11-20 16:57:17,734 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:57:29,994 - __main__ - INFO - ============================================================
+2025-11-20 16:57:29,994 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:57:29,994 - __main__ - INFO - ⏰ Time: 2025-11-20 16:57:29.994907
+2025-11-20 16:57:29,994 - __main__ - INFO - ============================================================
+2025-11-20 16:57:30,024 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:30,024 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:30,028 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:57:30,030 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:30,030 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:30,032 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:57:30,033 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:30,034 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:30,035 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:57:30,037 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:30,037 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,038 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:30,038 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:30,039 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:30,039 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:30,039 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:30,039 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:30,039 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:57:30,039 - __main__ - INFO - ============================================================
+2025-11-20 16:57:30,039 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:57:30,039 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:57:30,039 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:57:30,039 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:57:30,039 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:57:30,039 - __main__ - INFO - ============================================================
+2025-11-20 16:57:30,039 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 16:57:33,475 - __main__ - INFO - ============================================================
+2025-11-20 16:57:33,475 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 16:57:33,475 - __main__ - INFO - ⏰ Time: 2025-11-20 16:57:33.475400
+2025-11-20 16:57:33,475 - __main__ - INFO - ============================================================
+2025-11-20 16:57:33,502 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:33,502 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:33,506 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 16:57:33,508 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:33,508 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,509 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:33,510 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,510 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:33,510 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:33,510 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:33,510 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:33,510 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 16:57:33,511 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:33,511 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:33,513 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 16:57:33,514 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 16:57:33,514 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR -    Please check:
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 16:57:33,516 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 16:57:33,517 - __main__ - INFO - ============================================================
+2025-11-20 16:57:33,517 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 16:57:33,517 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 16:57:33,517 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 16:57:33,517 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 16:57:33,517 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 16:57:33,517 - __main__ - INFO - ============================================================
+2025-11-20 16:57:33,517 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 17:00:57,107 - __main__ - INFO - ============================================================
+2025-11-20 17:00:57,107 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 17:00:57,107 - __main__ - INFO - ⏰ Time: 2025-11-20 17:00:57.107298
+2025-11-20 17:00:57,107 - __main__ - INFO - ============================================================
+2025-11-20 17:00:57,133 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:00:57,133 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:00:57,136 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 17:00:57,138 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:00:57,138 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:00:57,141 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 17:00:57,142 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:00:57,142 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:00:57,144 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 17:00:57,145 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:00:57,145 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:00:57,147 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 17:00:57,147 - __main__ - INFO - ============================================================
+2025-11-20 17:00:57,147 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 17:00:57,147 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 17:00:57,147 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 17:00:57,147 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 17:00:57,147 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 17:00:57,147 - __main__ - INFO - ============================================================
+2025-11-20 17:00:57,147 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 17:01:01,576 - __main__ - INFO - ============================================================
+2025-11-20 17:01:01,576 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 17:01:01,576 - __main__ - INFO - ⏰ Time: 2025-11-20 17:01:01.576278
+2025-11-20 17:01:01,576 - __main__ - INFO - ============================================================
+2025-11-20 17:01:01,603 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:01,603 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,607 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:01,607 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,607 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:01,607 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:01,608 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:01,608 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:01,608 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 17:01:01,609 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:01,609 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:01,611 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 17:01:01,612 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:01,612 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,613 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:01,613 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,613 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:01,613 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:01,614 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:01,614 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:01,614 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 17:01:01,615 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:01,615 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:01,617 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 17:01:01,617 - __main__ - INFO - ============================================================
+2025-11-20 17:01:01,617 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 17:01:01,617 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 17:01:01,617 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 17:01:01,617 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 17:01:01,617 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 17:01:01,617 - __main__ - INFO - ============================================================
+2025-11-20 17:01:01,617 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 17:01:05,247 - __main__ - INFO - ============================================================
+2025-11-20 17:01:05,247 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 17:01:05,248 - __main__ - INFO - ⏰ Time: 2025-11-20 17:01:05.248015
+2025-11-20 17:01:05,248 - __main__ - INFO - ============================================================
+2025-11-20 17:01:05,275 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:05,275 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:05,279 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 17:01:05,280 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:05,280 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:05,282 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 17:01:05,283 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:05,283 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:05,284 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 17:01:05,285 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:05,286 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:05,287 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 17:01:05,287 - __main__ - INFO - ============================================================
+2025-11-20 17:01:05,287 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 17:01:05,287 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 17:01:05,287 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 17:01:05,287 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 17:01:05,287 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 17:01:05,287 - __main__ - INFO - ============================================================
+2025-11-20 17:01:05,287 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 17:01:08,788 - __main__ - INFO - ============================================================
+2025-11-20 17:01:08,788 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 17:01:08,788 - __main__ - INFO - ⏰ Time: 2025-11-20 17:01:08.788703
+2025-11-20 17:01:08,788 - __main__ - INFO - ============================================================
+2025-11-20 17:01:08,817 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:08,817 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,823 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:08,823 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,823 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:08,824 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:08,824 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:08,824 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:08,824 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.recipient@yopmail.com
+2025-11-20 17:01:08,825 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:08,825 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:08,827 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to john.blockchain@yopmail.com
+2025-11-20 17:01:08,828 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:08,828 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,829 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:08,830 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,830 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:08,830 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:08,830 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:08,830 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:08,830 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.frontend@yopmail.com
+2025-11-20 17:01:08,831 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 17:01:08,831 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR - ❌ [EMAIL] Network error connecting to SMTP server: [Errno 101] Network is unreachable
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR -    SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR -    Please check:
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR -    1. Internet connection is available
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR -    2. SMTP_HOST and SMTP_PORT are correct
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR -    3. Firewall allows outbound connections on port 587
+2025-11-20 17:01:08,833 - app.services.email_service - ERROR - ❌ [EMAIL] Failed to send notification to jane.backend@yopmail.com
+2025-11-20 17:01:08,833 - __main__ - INFO - ============================================================
+2025-11-20 17:01:08,833 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 17:01:08,833 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 17:01:08,833 - __main__ - INFO -    ✅ Emails Sent: 0
+2025-11-20 17:01:08,833 - __main__ - INFO -    ❌ Emails Failed: 4
+2025-11-20 17:01:08,833 - __main__ - INFO -    📝 Notifications Marked: 0
+2025-11-20 17:01:08,833 - __main__ - INFO - ============================================================
+2025-11-20 17:01:08,833 - __main__ - WARNING - ⚠️  Some emails failed to send. Check logs for details.
+2025-11-20 19:11:55,045 - __main__ - INFO - ============================================================
+2025-11-20 19:11:55,045 - __main__ - INFO - 📧 Starting Email Notification Sender Cron Job
+2025-11-20 19:11:55,045 - __main__ - INFO - ⏰ Time: 2025-11-20 19:11:55.045312
+2025-11-20 19:11:55,045 - __main__ - INFO - ============================================================
+2025-11-20 19:11:55,073 - app.services.email_service - INFO - 📧 [EMAIL] Adding CC to primary user: john@example.com
+2025-11-20 19:11:55,074 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 19:11:55,074 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 19:11:56,308 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 19:11:56,951 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to john.recipient@yopmail.com...
+2025-11-20 19:11:56,951 - app.services.email_service - INFO - 📧 [EMAIL] CC: john@example.com
+2025-11-20 19:11:58,740 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to john.recipient@yopmail.com
+2025-11-20 19:11:58,741 - app.services.email_service - INFO - ✅ [EMAIL] CC sent to: john@example.com
+2025-11-20 19:11:58,741 - app.services.email_service - INFO -    Jobs included: Senior AI/ML Engineer, Blockchain Developer, Machine Learning Researcher, Python Backend Developer, AI/ML Data Scientist, Blockchain Solutions Architect
+2025-11-20 19:11:59,002 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to john.recipient@yopmail.com, marked 6 notifications
+2025-11-20 19:11:59,012 - app.services.email_service - INFO - 📧 [EMAIL] Adding CC to primary user: john@example.com
+2025-11-20 19:11:59,012 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 19:11:59,013 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 19:11:59,959 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 19:12:00,608 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to john.blockchain@yopmail.com...
+2025-11-20 19:12:00,609 - app.services.email_service - INFO - 📧 [EMAIL] CC: john@example.com
+2025-11-20 19:12:02,246 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to john.blockchain@yopmail.com
+2025-11-20 19:12:02,246 - app.services.email_service - INFO - ✅ [EMAIL] CC sent to: john@example.com
+2025-11-20 19:12:02,246 - app.services.email_service - INFO -    Jobs included: Blockchain Developer, Blockchain Solutions Architect
+2025-11-20 19:12:02,514 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to john.blockchain@yopmail.com, marked 2 notifications
+2025-11-20 19:12:02,527 - app.services.email_service - INFO - 📧 [EMAIL] Adding CC to primary user: jane@example.com
+2025-11-20 19:12:02,528 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 19:12:02,528 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 19:12:07,507 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 19:12:08,160 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to jane.frontend@yopmail.com...
+2025-11-20 19:12:08,160 - app.services.email_service - INFO - 📧 [EMAIL] CC: jane@example.com
+2025-11-20 19:12:09,865 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to jane.frontend@yopmail.com
+2025-11-20 19:12:09,866 - app.services.email_service - INFO - ✅ [EMAIL] CC sent to: jane@example.com
+2025-11-20 19:12:09,867 - app.services.email_service - INFO -    Jobs included: Frontend UI Developer, Full Stack JavaScript Developer, React UI/UX Developer, Python Backend Developer, Node.js Backend Engineer, React Native Mobile Developer, Full Stack React Developer
+2025-11-20 19:12:10,139 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to jane.frontend@yopmail.com, marked 7 notifications
+2025-11-20 19:12:10,153 - app.services.email_service - INFO - 📧 [EMAIL] Adding CC to primary user: jane@example.com
+2025-11-20 19:12:10,154 - app.services.email_service - INFO - 📧 [EMAIL] Connecting to Gmail SMTP server...
+2025-11-20 19:12:10,154 - app.services.email_service - INFO - 📧 [EMAIL] SMTP_HOST: smtp.gmail.com, SMTP_PORT: 587
+2025-11-20 19:12:15,150 - app.services.email_service - INFO - 📧 [EMAIL] Logging in as work.1naman21@gmail.com...
+2025-11-20 19:12:15,862 - app.services.email_service - INFO - 📧 [EMAIL] Sending email to jane.backend@yopmail.com...
+2025-11-20 19:12:15,862 - app.services.email_service - INFO - 📧 [EMAIL] CC: jane@example.com
+2025-11-20 19:12:17,644 - app.services.email_service - INFO - ✅ [EMAIL] Successfully sent email to jane.backend@yopmail.com
+2025-11-20 19:12:17,645 - app.services.email_service - INFO - ✅ [EMAIL] CC sent to: jane@example.com
+2025-11-20 19:12:17,645 - app.services.email_service - INFO -    Jobs included: Frontend UI Developer, Full Stack JavaScript Developer, React UI/UX Developer, Python Backend Developer, Node.js Backend Engineer, React Native Mobile Developer, Full Stack React Developer
+2025-11-20 19:12:17,918 - app.services.email_service - INFO - ✅ [EMAIL] Sent notification to jane.backend@yopmail.com, marked 7 notifications
+2025-11-20 19:12:17,919 - __main__ - INFO - ============================================================
+2025-11-20 19:12:17,919 - __main__ - INFO - 📊 Email Sender Summary:
+2025-11-20 19:12:17,919 - __main__ - INFO -    👥 Recipients Processed: 4
+2025-11-20 19:12:17,919 - __main__ - INFO -    ✅ Emails Sent: 4
+2025-11-20 19:12:17,919 - __main__ - INFO -    ❌ Emails Failed: 0
+2025-11-20 19:12:17,919 - __main__ - INFO -    📝 Notifications Marked: 22
+2025-11-20 19:12:17,919 - __main__ - INFO - ============================================================
+2025-11-20 19:12:17,919 - __main__ - INFO - ✅ Email notification job completed successfully
